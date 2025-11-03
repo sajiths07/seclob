@@ -1,0 +1,42 @@
+name: seclob
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+  google_fonts: ^6.3.2
+  sizer: ^3.1.3
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Correctly declare the splash background image
+  assets:
+    - assets/
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  # Change this to your new icon path
+  image_path: "assets/logo.png"  # Replace with your actual icon file
+  adaptive_icon_foreground: "assets/logo.png"
+  adaptive_icon_background: "#FFFFFF"  # You can use a color instead of image
+  # iOS specific settings
+  ios_config:
+    generate: true
